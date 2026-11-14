@@ -1,5 +1,5 @@
 // Price data in CAD
-var base = 2650, toggles = 15, animated = 30, arms = 90, armSingle = 60, cheekPuff = 15, tongueOut = 60, bridger = 180, bridgerPlus = 90, hair = 300;
+var base = 2650, toggles = 15, animated = 30, arms = 90, armSingle = 60, cheekPuff = 15, tongueOut = 60, bridger = 180, bridgerPlus = 90, hair = 450, halfHair = 225, outfitSimple = 150, outfit = 450;
 // CAD-USD conversion rate
 var rate;
 
@@ -49,6 +49,18 @@ request.onreadystatechange = function() {
         n = document.createElement("small");
         n.innerText = " ($" + hair + "+ CAD)";
         document.querySelector("#priceHair").after(n);
+        document.querySelector("#priceHalfHair").innerHTML = Round(Convert(halfHair)) + "+ USD";
+        n = document.createElement("small");
+        n.innerText = " ($" + halfHair + "+ CAD)";
+        document.querySelector("#priceHalfHair").after(n);
+        document.querySelector("#priceOutfitSimple").innerHTML = Round(Convert(outfitSimple)) + "+ USD";
+        n = document.createElement("small");
+        n.innerText = " ($" + outfitSimple + "+ CAD)";
+        document.querySelector("#priceOutfitSimple").after(n);
+        document.querySelector("#priceOutfit").innerHTML = Round(Convert(outfit)) + "+ USD";
+        n = document.createElement("small");
+        n.innerText = " ($" + outfit + "+ CAD)";
+        document.querySelector("#priceOutfit").after(n);
         document.querySelector("#priceCheek").innerHTML = Round(Convert(cheekPuff)) + "+ USD";
         n = document.createElement("small");
         n.innerText = " ($" + cheekPuff + "+ CAD)";
@@ -70,9 +82,14 @@ request.onreadystatechange = function() {
     else
     {
         document.querySelector("#priceBase").innerHTML = "$" + base + "+ CAD";
-        document.querySelector("#priceToggle").innerHTML = "$" + toggles + " CAD";
-        document.querySelector("#priceAnimated").innerHTML = "$" + animated + " CAD";
+        document.querySelector("#priceToggle").innerHTML = "$" + toggles + "+ CAD";
+        document.querySelector("#priceAnimated").innerHTML = "$" + animated + "+ CAD";
         document.querySelector("#priceArms").innerHTML = "$" + arms + "+ CAD";
+        document.querySelector("#priceArmSingle").innerHTML = "$" + armSingle + "+ CAD";
+        document.querySelector("#priceHair").innerHTML = "$" + hair + "+ CAD";
+        document.querySelector("#priceHalfHair").innerHTML = "$" + halfHair + "+ CAD";
+        document.querySelector("#priceOutfitSimple").innerHTML = "$" + outfitSimple + "+ CAD";
+        document.querySelector("#priceOutfit").innerHTML = "$" + outfit + "+ CAD";
         document.querySelector("#priceCheek").innerHTML = "$" + cheekPuff + "+ CAD";
         document.querySelector("#priceTongue").innerHTML = "$" + tongueOut + "+ CAD";
         document.querySelector("#priceBridger").innerHTML = "$" + bridger + "+ CAD";
