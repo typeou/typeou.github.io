@@ -1,5 +1,5 @@
 // Price data in CAD
-var base = 2650, discounted = 2180, toggles = 15, animated = 30, arms = 90, armSingle = 60, cheekPuff = 15, tongueOut = 60, bridger = 180, bridgerPlus = 90;
+var base = 2650, discounted = 2120, toggles = 15, animated = 30, arms = 90, armSingle = 60, cheekPuff = 15, tongueOut = 60, bridger = 180, bridgerPlus = 90;
 // CAD-USD conversion rate
 var rate;
 
